@@ -1,6 +1,6 @@
-# TypeScript Katas Starter
+# JavaScript Katas Starter
 
-- Write test files in the `tests` directory (e.g., `*.spec.ts`).
+- Write test files in the `tests` directory (e.g., `*.spec.js`).
 - Write your kata solutions in the `app` directory.
 
 ## Suggested Katas
@@ -10,39 +10,36 @@
 You can find TDD learning resources on our [Learn Tech site](https://learn.madetech.com/technology/core-skills/tdd/). 
 
 ## Prerequisites
-- Install Bun: https://bun.com/docs/installation
-  - Via script (see the Bun website for latest): `curl -fsSL https://bun.sh/install | bash`
-  - npm (the last `npm` command you'll ever need!) - `npm install -g bun`
-  - macOS (Homebrew): `brew install oven-sh/bun/bun`
-  - Windows: `powershell -c "irm bun.sh/install.ps1|iex"`
+- Install Node.js: https://nodejs.org/
+- npm is included with Node.js
 
-## Running tests (Bun)
+## Running tests (Node.js)
 
-- Install type definitions
+- Install dependencies
 ```sh
-bun install
+npm install
 ```
 
 - Run all tests
 ```sh
-bun test
+npm test
 ```
 
-- Watch mode
+- Watch mode (Node.js 18.11+)
 ```sh
-bun test --watch
+node --test --watch tests/*.spec.js
 ```
 
-- Run a single test file (pattern)
+- Run a single test file
 ```sh
-bun test subtract
+node --test tests/subtract.spec.js
 ```
 
-- Coverage
+- Run tests with coverage
 ```sh
-bun test --coverage
+npm run test-coverage
 ```
 
 ## Notes
-- Bun uses tsconfig.json via bunfig.toml, including the `@/*` alias → `app/*`.
-- Bun's test runner is similar to Jest but has some differences; see https://bun.sh/docs/test for details.
+- This project uses ES Modules (`"type": "module"` in `package.json`).
+- Tests use the built-in Node.js test runner (`node:test`).
