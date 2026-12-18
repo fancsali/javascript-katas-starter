@@ -1,10 +1,11 @@
 {
-  "name": "typescript-katas-starter",
+  "name": "javascript-katas-starter",
   "version": "1.2.0",
-  "description": "TypeScript Katas Starter",
+  "description": "JavaScript Katas Starter",
   "license": "MIT",
   "private": true,
-  "devDependencies": {
-    "@types/bun": "latest"
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.spec.js"
   }
 }
